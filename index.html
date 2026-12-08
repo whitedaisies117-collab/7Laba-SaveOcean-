@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SaveOcean — экологический проект по защите Мирового океана и морской фауны. Узнайте о проблемах загрязнения и о том, как помочь.">
+    <meta name="keywords" content="SaveOcean, защита океана, морская фауна, экология, волонтеры, очистка океана">
+    <title>SaveOcean — Защита Мирового океана и морской фауны</title>
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <link rel="stylesheet" href="style.css">
+    <link type="image/x-icon" href="cosatca.png" rel="icon">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="#">
+                    <img src="cosatca.png" alt="Логотип SaveOcean" width="80" height="80">
+                    SaveOcean
+                </a>
+            </div>
+        </div>
+        <nav class="nav">
+            <div class="container">
+                <ul class="nav-list">
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#problems">Проблемы</a></li>
+                    <li><a href="#help" id="helpNavLink">Как помочь</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about" class="hero section-box">
+            <div class="container hero-flex">
+                <div class="hero-img">
+                    <img src="volonters.jpg" alt="Команда проекта SaveOcean" width="500" height="350">
+                </div>
+                <div class="hero-content">
+                    <h1>О нас: миссия SaveOcean</h1>
+                    <p>SaveOcean — это объединение волонтеров, морских биологов и неравнодушных людей, которые ежедневно борются за сохранение подводного мира.</p>
+                    <p>С 2020 года мы организуем экспедиции по очистке прибрежных зон, спасаем пострадавших морских животных и проводим открытые лекции об экологии водных ресурсов.</p>
+                    
+                    <div id="moreProblemsText" class="extra-text">
+                        <p><strong>Почему это критически важно сейчас:</strong></p>
+                        <p>По данным морских биологов, к 2050 году масса пластика в океане может превысить общую массу всей рыбы. Микропластик уже обнаруживают в глубоководных впадинах и в организмах морских обитателей.</p>
+                        <p>Кроме мусора, серьезную угрозу несут разливы нефтепродуктов и чрезмерный промышленный вылов, из-за которого популяции китов, дельфинов и морских черепах стремительно сокращаются.</p>
+                    </div>
+
+                    <div class="btn-wrapper">
+                        <button type="button" class="btn" id="toggleProblemsBtn">
+                            Узнать о проблемах <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="problems" class="about section-box">
+            <div class="container about-flex">
+                <div class="about-img">
+                    <img src="plastic_v_okeane.jpg" alt="Загрязнение океана и угроза морской фауне" width="500" height="350">
+                </div>
+                <div class="about-content">
+                    <h2>Главные проблемы Мирового океана</h2>
+                    <p>Ежегодно в океан попадает более 8 миллионов тонн пластиковых отходов. Морские черепахи, дельфины и птицы принимают пластик за пищу или запутываются в брошенных рыболовных сетях.</p>
+                    <p>Потепление воды и химические стоки разрушают коралловые рифы — дом для четверти всех морских видов. Без срочных действий хрупкая экосистема океана может быть необратимо нарушена.</p>
+                    <div class="btn-wrapper">
+                        <a href="#help" class="btn" id="helpSectionBtn">Как помочь <i class="fas fa-hand-holding-heart"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-divider" aria-label="Галерея океана">
+            <div class="container gallery-flex">
+                <div class="gallery-item">
+                    <img src="picture1.jpg" alt="Морская черепаха в чистой воде" width="350" height="220">
+                </div>
+                <div class="gallery-item">
+                    <img src="picture2.jpg" alt="Коралловый риф и рыбы" width="350" height="220">
+                </div>
+                <div class="gallery-item">
+                    <img src="picture3.jpg" alt="Волонтеры очищают побережье" width="350" height="220">
+                </div>
+            </div>
+        </section> 
+    </main>
+
+    <footer id="help" class="footer">
+        <div class="container">
+            <div class="footer-slider">
+                <button type="button" class="slider-btn prev-btn" id="prevBtn" aria-label="Предыдущий способ помощи">
+                    &lt;
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="slider-content">
+                    <div class="slide active">
+                        <h3><i class="fas fa-hands-helping"></i> Как помочь: станьте волонтером</h3>
+                        <p>Присоединяйтесь к нашим регулярным акциям по уборке берегов рек и озер. Ближайший выезд: суббота в 10:00 (сбор: г. Минск, ул. Немига, 12).</p>
+                    </div>
+                    <div class="slide">
+                        <h3><i class="fas fa-recycle"></i> Как помочь: откажитесь от лишнего пластика</h3>
+                        <p>Используйте многоразовые бутылки и шопперы, сортируйте отходы и поддерживайте фонды спасения морских животных информационно или пожертвованием.</p>
+                    </div>
+                    <div class="slide">
+                        <h3><i class="fas fa-envelope"></i> Связаться с координаторами SaveOcean</h3>
+                        <p>
+                            Телефон: <a href="tel:+375291234567">+375 (29) 123-45-67</a> | 
+                            E-mail: <a href="mailto:info@saveocean.by">info@saveocean.by</a>
+                        </p>
+                        <p class="socials">
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i> Instagram</a>
+                            <a href="#" aria-label="Telegram"><i class="fab fa-telegram"></i> Telegram</a>
+                        </p>
+                    </div>
+                </div>
+                <button type="button" class="slider-btn next-btn" id="nextBtn" aria-label="Следующий способ помощи">
+                    &gt;
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
